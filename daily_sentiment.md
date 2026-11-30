@@ -1,7 +1,7 @@
 # 📊 Daily Sentiment (auto build)
-Generated: 2026-11-29 17:12 UTC
+Generated: 2026-11-30 21:41 UTC
 
-1) **Crypto F&G**: 11 (Extreme Fear) | Y: 10 | Δ: 1
+1) **Crypto F&G**: 19 (Extreme Fear) | Y: 11 | Δ: 8
 2) **Stock F&G**: — | Y: — | Δ: —
 3) **Funding**: (filled via CoinGlass if key present)
 4) **Put/Call**: —
